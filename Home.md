@@ -13,10 +13,9 @@ Reference:
 Docker Spring boot Reference:
 1. https://ropenscilabs.github.io/r-docker-tutorial/04-Dockerhub.html
 
- ##DOCKER IMAGE CREATE COMMAND
- ==============================
+>  ##DOCKER IMAGE CREATE COMMAND
+>  ==============================
 
- $  docker build -f Dockerfile -t dockerspringboot .
- $  ducker images
- $  docker images
- $  docker run -p 8085:8085 dockerspringboot
+>  $  docker build -f Dockerfile -t <image name> .
+>  $  docker images  [to check if your images is built or not]
+>  $  docker run -p 8085:8085 <image name>  [first one is service port, second one is internal port]
