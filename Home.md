@@ -19,3 +19,12 @@ Docker Spring boot Reference:
 `> $  docker build -f Dockerfile -t <image name> .`
 `> $  docker images  [to check if your images is built or not]`
 `> $  docker run -p 8085:8085 <image name>  [first one is service port, second one is internal port]`
+
+
+
+
+Zipkin:
+===============
+zipkinServer: ` Docker run -d -p 9411:9411 openzipkin/zipkin`
+
+Reference:  https://howtodoinjava.com/spring-cloud/spring-cloud-zipkin-sleuth-tutorial/
