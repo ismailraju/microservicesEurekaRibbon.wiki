@@ -3,9 +3,9 @@
 Install ElasticSearch
 =================================
 
-docker pull docker.elastic.co/elasticsearch/elasticsearch:6.3.2
+`docker pull docker.elastic.co/elasticsearch/elasticsearch:6.3.2`
 
-docker run -p 9200:9200 -p 9300:9300 -e "discovery.type=single-node" docker.elastic.co/elasticsearch/elasticsearch:6.3.2
+`docker run -p 9200:9200 -p 9300:9300 -e "discovery.type=single-node" docker.elastic.co/elasticsearch/elasticsearch:6.3.2`
 
 
 
@@ -16,7 +16,7 @@ logstash install
 #
 #
 
-sudo apt-get install apt-transport-https
+`sudo apt-get install apt-transport-https`
 wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
 echo "deb https://artifacts.elastic.co/packages/6.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-6.3.list
 echo "deb https://artifacts.elastic.co/packages/6.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-6.3.2.list
